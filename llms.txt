@@ -1,0 +1,9 @@
+## Pages
+- [- Annilasica](/productdetail): No description available
+- [- Annilasica](/shop): Browse our complete product catalog from Medusa
+- [- Shop](/category): No description available
+- [Checkout - Annilasica](/checkout): Complete your order
+- [Order Confirmed - Annilasica](/ordersuccess): Your order has been confirmed
+- [Untitled Page](/about): No description available
+- [Untitled Page](/home): No description available
+- [Untitled Page](/products): No description available

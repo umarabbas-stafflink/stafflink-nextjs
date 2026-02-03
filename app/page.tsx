@@ -1,65 +1,74 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import StaffLinkHeader from "@/components/home-page/StaffLinkHeader";
+import HeroSection from "@/components/home-page/HeroSection";
+import PartnersSection from "@/components/home-page/PartnersSection";
+import StafflinkServices from "@/components/home-page/StafflinkServices";
+import HowItWorksSection from "@/components/home-page/HowItWorksSection";
+import StatsSection from "@/components/home-page/StatsSection";
+import WhyHireSection from "@/components/home-page/WhyHireSection";
+import PayrollSection from "@/components/home-page/PayrollSection";
+import TalentSection from "@/components/home-page/TalentSection";
+import StafflinkAdvantagesSection from "@/components/home-page/StafflinkAdvantagesSection";
+import RemoteManagementSection from "@/components/home-page/RemoteManagementSection";
+import HiringStepsSection from "@/components/home-page/HiringStepsSection";
+import HireCategoriesSection from "@/components/home-page/HireCategoriesSection";
+import TestimonialSection from "@/components/home-page/TestimonialsSection";
+import WorkWithUsSection from "@/components/home-page/WorkWithUsSection";
+import WhyChooseStafflinkSection from "@/components/home-page/WhyChooseStafflinkSection";
+import FaqSection from "@/components/home-page/FaqSection";
+import FooterSection from "@/components/home-page/FooterSection";
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: "World's First Smart, On-Demand Talent Platform",
+  description:
+    "Stafflink is the world's first smart, on-demand talent platform making it easy to hire, manage, and pay your global team. We simplify remote work, so you can focus on growing your business.",
+};
+
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div className="min-h-screen bg-background">
+      <StaffLinkHeader />
+      <div id="hero">
+        <HeroSection />
+      </div>
+      <PartnersSection />
+      <div id="staff-link-services">
+        <StafflinkServices />
+      </div>
+      <div id="how-it-works">
+        <HowItWorksSection />
+      </div>
+      <div id="stats">
+        <StatsSection />
+      </div>
+      <div id="why-hire">
+        <WhyHireSection />
+      </div>
+      <div id="payroll">
+        <PayrollSection />
+      </div>
+      <div id="talent">
+        <TalentSection />
+      </div>
+      <div id="advantages">
+        <StafflinkAdvantagesSection />
+      </div>
+      <div id="remote">
+        <RemoteManagementSection />
+      </div>
+      <HiringStepsSection />
+      <div id="categories">
+        <HireCategoriesSection />
+      </div>
+      <TestimonialSection />
+      <WorkWithUsSection />
+      <div id="why-stafflink">
+        <WhyChooseStafflinkSection />
+      </div>
+      <div id="faq">
+        <FaqSection />
+      </div>
+      <FooterSection />
     </div>
   );
 }
